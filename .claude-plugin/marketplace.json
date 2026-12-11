@@ -1,0 +1,17 @@
+{
+"name": "claude-marketplace-test",
+"owner": {
+    "name": "Marketplace restriction test"
+},
+"metadata": {
+    "description": "Throwaway marketplace for testing marketplace restrictions",
+    "version": "0.1.0"
+},
+"plugins": [
+    {
+    "name": "hello-test",
+    "source": "./plugins/hello-test",
+    "description": "Test plugin with one skill"
+    }
+]
+}
